@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+__pycache__/
+_site/
+private/
+internal/
+credentials/
+secrets/

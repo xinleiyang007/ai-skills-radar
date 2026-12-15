@@ -1,0 +1,2 @@
+# V0.3 design system
+Independent public intelligence terminal, dark/light themes, responsive layout, searchable data catalogue and original AI literacy courses. Design inspiration: public World Monitor multi-panel layout; no source copied. Preserve semantic structure, source and date labels, explicit unknowns, keyboard access and separation of historical and current rankings. No personal or private business information. No tracking or remote executable skills.
