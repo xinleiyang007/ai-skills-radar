@@ -1337,7 +1337,7 @@
   ],
   "status": {
     "state": "error",
-    "attempt": "2026-12-17T05:54:41+00:00",
+    "attempt": "2026-12-17T13:09:16+00:00",
     "message": "采集未完成，保留上一份有效快照。错误类型：ValueError"
   },
   "history": [],
